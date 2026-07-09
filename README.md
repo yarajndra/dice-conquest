@@ -1,6 +1,6 @@
 # 🎲 Dice Conquest
 
-Web-based turn-based strategy game bergaya war-room. Kuasai peta heksagonal dengan taktik probabilitas dadu. Terinspirasi Risk & Dice Wars, tapi disetel agar padat dan strategis — bukan berlarut-larut.
+Web-based turn-based strategy game bergaya war-room. Kuasai peta heksagonal dengan taktik probabilitas dadu. Terinspirasi Risk & Dice Wars, tapi disetel agar padat dan strategis.
 
 ## Menjalankan (di VS Code)
 
